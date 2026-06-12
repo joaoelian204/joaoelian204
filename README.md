@@ -10,7 +10,8 @@
 
 ### 👨‍💻 Sobre Mí
 
-Estudiante de sexto semestre de **Ingeniería de Software** en la Universidad Laica Eloy Alfaro de Manabí (Manta, Ecuador). Soy un apasionado de la tecnología y el aprendizaje continuo, siempre motivado por afrontar nuevos retos técnicos y resolver problemas reales a través del código.
+Me presento, soy Joao y estuido **Ingeniería de Software** en la Universidad Laica Eloy Alfaro de Manabí (Manta, Ecuador). 
+Soy un apasionado de la tecnología y el aprendizaje continuo, siempre motivado por afrontar nuevos retos técnicos y resolver problemas reales a través de logia convertida en código.
 
 Tengo conocimientos tanto en desarrollo Backend como Frontend. Me gusta construir lógica del lado del servidor experimentando con **Python** y frameworks de su ecosistema, así como estructurar proyectos interactivos con **JavaScript** y **TypeScript**. Además, me gusta integrar herramientas de **Inteligencia Artificial** como copiloto estratégico en mi flujo de trabajo diario para optimizar la estructura de la lógica, refactorizar código y agilizar la resolución de fallos técnicos.
 
