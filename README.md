@@ -56,8 +56,8 @@ Para mis proyectos y flujos de aprendizaje, utilizo un ecosistema moderno dividi
 
 ### 🧠 Automatización & IA Copilot
 * Utilizo flujos de automatización y orquestación asistida por Inteligencia Artificial para acelerar procesos de desarrollo y prototipado rápido.
-* Implementación de buenas prácticas en prompts de ingeniería para depuración ágil de código y diseño lógico de bases de datos.
+* Implementación de buenas prácticas para depuración ágil de código y diseño lógico de bases de datos.
 
 <p align="center">
-  ¡Gracias por visitar mi perfil! Siéntete libre de revisar mis repositorios y proyectos. 🚀
+  ¡Gracias por visitar mi perfil! Siéntete libre de revisar mis repositorios y proyectos. 
 </p>
