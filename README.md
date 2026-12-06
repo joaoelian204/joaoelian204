@@ -11,54 +11,94 @@
   <a href="https://www.linkedin.com/in/joaoelianmoreira/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:joaoelian24@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://portafolioweb-joao.netlify.app/content/cv/CV_Joao_Elian_Moreira_Palma.pdf"><img src="https://img.shields.io/badge/CV-2ea043?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Descargar CV" /></a>
+  <img src="https://komarev.com/ghpvc/?username=JoaoElian204&label=Visitas&color=4ec9b0&style=for-the-badge" alt="Visitas al perfil" />
 </p>
 
 ---
 
-### 👨‍💻 Sobre mí
+## 👨‍💻 Sobre mí
+
+<table>
+  <tr>
+    <td width="56%" valign="top">
 
 ```ts
 const joao = {
-  rol: "Desarrollador Full Stack · Enfoque Backend",
-  experiencia: "1 año y medio desarrollando software",
+  rol: "Desarrollador Full Stack",
+  enfoque: "Backend · APIs · Datos",
+  experiencia: "1.5 años construyendo software",
   ubicacion: "Manta, Ecuador 🇪🇨",
-  formacion: "Ingeniería en Software — ULEAM (recta final)",
-  ahora: "Observatorio de KPIs de la ULEAM (proyecto de titulación)",
+  formacion: "Ing. en Software — ULEAM",
+  ahora: "Observatorio de KPIs (ULEAM)",
   disponible: true,
 };
 ```
 
-- 🔭 Desarrollo el **sistema de indicadores de gestión (KPI)** de la ULEAM: Laravel, Angular, PostgreSQL con seguridad a nivel de fila, Redis y CI/CD en Azure DevOps.
-- 🧩 Me especializo en **backend**: APIs REST y GraphQL, microservicios y bases de datos bien diseñadas.
-- 🤖 Integro **IA y agentes** para automatizar procesos y acelerar el desarrollo.
-- 🌱 Aprendizaje continuo, lógica para resolver problemas y trabajo en equipo.
+</td>
+<td width="44%" valign="top">
 
----
+**Hola, soy Joao.** Construyo aplicaciones web de punta a punta, con el foco puesto en un backend sólido: APIs limpias, bases de datos bien diseñadas y despliegues reproducibles.
 
-### 🛠️ Stack
+- 🔭 Ahora desarrollo el **sistema de indicadores de gestión** de la ULEAM.
+- 🧩 Fuerte en **Laravel, NestJS, Python y Go**.
+- 🤖 Integro **IA y agentes** para automatizar procesos.
+- 💬 Hablo español (nativo) e inglés (básico).
+
+</td>
+  </tr>
+</table>
+
+## 🧭 Cómo trabajo
 
 <table>
   <tr>
-    <td align="center" width="130"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=php,laravel,py,django,fastapi,flask,nodejs,nestjs,go&theme=dark" alt="Backend" /></td>
+    <td width="50%" valign="top">
+      <h4>🏗️ Arquitectura clara</h4>
+      Módulos con responsabilidades separadas (Clean Architecture, CQRS), fáciles de mantener y extender.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔐 Seguridad desde el diseño</h4>
+      Control de acceso por roles, Row-Level Security en PostgreSQL y auditoría de cada cambio.
+    </td>
   </tr>
   <tr>
-    <td align="center"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=angular,ts,js,react,vue,tailwind&theme=dark" alt="Frontend" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Datos</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark" alt="Datos" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,azure,git,github,linux,vite,netlify,vercel&theme=dark" alt="DevOps" /></td>
+    <td width="50%" valign="top">
+      <h4>✅ Calidad verificable</h4>
+      Pruebas automatizadas (PHPUnit, Vitest, Playwright) y CI/CD para entregar con confianza.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🐳 Entornos reproducibles</h4>
+      Docker de principio a fin, colas en Redis y trazas con OpenTelemetry.
+    </td>
   </tr>
 </table>
 
 ---
 
-### 🚀 Proyectos destacados
+## 🛠️ Stack
+
+<table>
+  <tr>
+    <td align="center" width="130"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=php,laravel,py,django,fastapi,flask,nodejs,nestjs,go&theme=dark" alt="PHP, Laravel, Python, Django, FastAPI, Flask, Node.js, NestJS, Go" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=angular,ts,js,react,vue,tailwind&theme=dark" alt="Angular, TypeScript, JavaScript, React, Vue, Tailwind" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Datos</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark" alt="PostgreSQL, MySQL, Redis" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,azure,git,github,linux,vite,netlify,vercel&theme=dark" alt="Docker, Azure, Git, GitHub, Linux, Vite, Netlify, Vercel" /></td>
+  </tr>
+</table>
+
+---
+
+## 🚀 Proyectos destacados
 
 <table>
   <tr>
@@ -99,27 +139,24 @@ const joao = {
 </table>
 
 <p align="center">
-  <a href="https://portafolioweb-joao.netlify.app/projects">Ver todos los proyectos en mi portafolio →</a>
+  <a href="https://portafolioweb-joao.netlify.app/projects"><img src="https://img.shields.io/badge/Ver_todos_los_proyectos_→-4ec9b0?style=for-the-badge" alt="Ver todos los proyectos" /></a>
 </p>
 
 ---
 
-### 💼 Experiencia
-
-| | Rol | Dónde |
-|---|---|---|
-| 🎓 | **Desarrollador Full Stack** · Proyecto de titulación | Observatorio Territorial — ULEAM · *Actual* |
-| 🏨 | **Practicante de Soporte Técnico** · Pasantías | Hotel Wyndham Sail Plaza Manta |
-| 🌐 | **Desarrollador Full Stack Freelance** · Prestación de servicios | Trillion Quest · Remoto |
-
----
+## 📈 Actividad en GitHub
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JoaoElian204&label=Visitas%20al%20perfil&color=0e639c&style=flat-square" alt="Visitas al perfil" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joaoelian204&theme=github_dark" width="100%" alt="Resumen de contribuciones" />
 </p>
 
 <p align="center">
-  <i>¡Gracias por pasar! Si te interesa mi perfil, escríbeme 🤝</i>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=joaoelian204&theme=github_dark" height="165" alt="Lenguajes con más commits" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joaoelian204&theme=github_dark" height="165" alt="Repositorios por lenguaje" />
+</p>
+
+<p align="center">
+  <i>¡Gracias por pasar! Si te interesa mi perfil, <a href="mailto:joaoelian24@gmail.com">escríbeme</a> 🤝</i>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4ec9b0,100:0e639c&height=110&section=footer" width="100%" alt="" />
