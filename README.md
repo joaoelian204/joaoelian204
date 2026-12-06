@@ -125,7 +125,7 @@ const joao = {
       <p>Estima el precio de vehículos usados con Machine Learning a partir de sus datos, con un porcentaje de confianza.</p>
       <p><code>Python</code> <code>Flask</code> <code>Scikit-learn</code> <code>Vue 3</code> <code>Docker</code></p>
       <a href="https://valora-auto.vercel.app/"><img src="https://img.shields.io/badge/Demo-0e639c?style=flat-square" alt="Demo" /></a>
-      <a href="https://github.com/joaoelian204/AutoVal-o-AutonomoMineria"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github" alt="Código" /></a>
+      <a href="https://github.com/joaoelian204/AutoValuo"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github" alt="Código" /></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://portal-ciudadano-manta-web.vercel.app/"><img src="https://portafolioweb-joao.netlify.app/content/images/portal-ciudadano-manta-proyecto/1769203679729-how2e6.jpg" alt="Portal Ciudadano Manta" /></a>
