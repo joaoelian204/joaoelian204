@@ -1,64 +1,125 @@
-<h1 align="center">¡Hola! 👋 Soy Joao Moreira</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e639c,100:4ec9b0&height=190&section=header&text=Joao%20Moreira&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Desarrollador%20Full%20Stack%20%C2%B7%20Enfoque%20Backend&descSize=18&descAlignY=58" width="100%" alt="Joao Moreira — Desarrollador Full Stack" />
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JoaoElian204&label=Perfil%20Views&color=2563eb&style=flat-square" alt="views on github" />
+  <a href="https://portafolioweb-joao.netlify.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=4EC9B0&center=true&vCenter=true&width=620&lines=APIs+REST+y+microservicios+con+Laravel%2C+NestJS+y+Go;Frontends+con+Angular%2C+React+y+Vue;PostgreSQL%2C+Redis+y+Docker+en+producci%C3%B3n;Construyendo+el+Observatorio+de+KPIs+de+la+ULEAM" alt="Lo que hago" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif" alt="Coding" width="280">
+  <a href="https://portafolioweb-joao.netlify.app/"><img src="https://img.shields.io/badge/Portafolio-0e639c?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Portafolio" /></a>
+  <a href="https://www.linkedin.com/in/joaoelianmoreira/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:joaoelian24@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://portafolioweb-joao.netlify.app/content/cv/CV_Joao_Elian_Moreira_Palma.pdf"><img src="https://img.shields.io/badge/CV-2ea043?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Descargar CV" /></a>
 </p>
-
-### 👨‍💻 Sobre Mí
-
-Me presento, soy Joao y estuido **Ingeniería de Software** en la Universidad Laica Eloy Alfaro de Manabí (Manta, Ecuador). 
-Soy un apasionado de la tecnología y el aprendizaje continuo, siempre motivado por afrontar nuevos retos técnicos y resolver problemas reales a través de logia convertida en código.
-
-Tengo conocimientos tanto en desarrollo Backend como Frontend. Me gusta construir lógica del lado del servidor experimentando con **Python** y frameworks de su ecosistema, así como estructurar proyectos interactivos con **JavaScript** y **TypeScript**. Además, me gusta integrar herramientas de **Inteligencia Artificial** como copiloto estratégico en mi flujo de trabajo diario para optimizar la estructura de la lógica, refactorizar código y agilizar la resolución de fallos técnicos.
 
 ---
 
-### 🛠️ Tech Stack
+### 👨‍💻 Sobre mí
 
-Para mis proyectos y flujos de aprendizaje, utilizo un ecosistema moderno dividido en:
+```ts
+const joao = {
+  rol: "Desarrollador Full Stack · Enfoque Backend",
+  experiencia: "1 año y medio desarrollando software",
+  ubicacion: "Manta, Ecuador 🇪🇨",
+  formacion: "Ingeniería en Software — ULEAM (recta final)",
+  ahora: "Observatorio de KPIs de la ULEAM (proyecto de titulación)",
+  disponible: true,
+};
+```
 
-#### 💻 Lenguajes de Programación
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-
-#### 🚀 Frameworks & Librerías
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-#### 🗄️ Bases de Datos
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
-
-#### ⚙️ DevOps, Herramientas & OS
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C8B5?style=for-the-badge&logo=netlify&logoColor=white)
+- 🔭 Desarrollo el **sistema de indicadores de gestión (KPI)** de la ULEAM: Laravel, Angular, PostgreSQL con seguridad a nivel de fila, Redis y CI/CD en Azure DevOps.
+- 🧩 Me especializo en **backend**: APIs REST y GraphQL, microservicios y bases de datos bien diseñadas.
+- 🤖 Integro **IA y agentes** para automatizar procesos y acelerar el desarrollo.
+- 🌱 Aprendizaje continuo, lógica para resolver problemas y trabajo en equipo.
 
 ---
 
-### 🧠 Automatización & IA Copilot
-* Utilizo flujos de automatización y orquestación asistida por Inteligencia Artificial para acelerar procesos de desarrollo y prototipado rápido.
-* Implementación de buenas prácticas para depuración ágil de código y diseño lógico de bases de datos.
+### 🛠️ Stack
+
+<table>
+  <tr>
+    <td align="center" width="130"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=php,laravel,py,django,fastapi,flask,nodejs,nestjs,go&theme=dark" alt="Backend" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=angular,ts,js,react,vue,tailwind&theme=dark" alt="Frontend" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Datos</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark" alt="Datos" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,azure,git,github,linux,vite,netlify,vercel&theme=dark" alt="DevOps" /></td>
+  </tr>
+</table>
+
+---
+
+### 🚀 Proyectos destacados
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://panel.130-131-97-144.sslip.io"><img src="https://portafolioweb-joao.netlify.app/content/images/observatorio-kpis-uleam/kpi-01-dashboard-eje.jpg" alt="Observatorio de KPIs" /></a>
+      <h4>📊 Observatorio de KPIs — ULEAM</h4>
+      <p>Plataforma institucional para registrar, verificar y publicar los indicadores de gestión de la universidad, con semáforo de desempeño, carga masiva desde Excel y fichas PDF.</p>
+      <p><code>Laravel</code> <code>Angular</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code></p>
+      <a href="https://panel.130-131-97-144.sslip.io"><img src="https://img.shields.io/badge/Demo_en_vivo-0e639c?style=flat-square" alt="Demo" /></a>
+      <img src="https://img.shields.io/badge/En_desarrollo-d7ba7d?style=flat-square" alt="En desarrollo" />
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://portafolioweb-joao.netlify.app/content/images/ritmia-app-movil-bienestar/ritmia-01-inicio-comidas.jpg" alt="Ritmia" />
+      <h4>💧 Ritmia — App móvil de bienestar</h4>
+      <p>App Android de bienestar hecha en equipo: alimentación, hidratación, actividad con GPS y retos, con datos locales en SQLite sincronizados con una API en Go.</p>
+      <p><code>React Native</code> <code>Expo</code> <code>Go</code> <code>CouchDB</code> <code>Firebase</code></p>
+      <img src="https://img.shields.io/badge/En_desarrollo-d7ba7d?style=flat-square" alt="En desarrollo" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://valora-auto.vercel.app/"><img src="https://portafolioweb-joao.netlify.app/content/images/autovaluo/1770788033223-sm4oxu.jpg" alt="AutoValúo" /></a>
+      <h4>🚗 AutoValúo</h4>
+      <p>Estima el precio de vehículos usados con Machine Learning a partir de sus datos, con un porcentaje de confianza.</p>
+      <p><code>Python</code> <code>Flask</code> <code>Scikit-learn</code> <code>Vue 3</code> <code>Docker</code></p>
+      <a href="https://valora-auto.vercel.app/"><img src="https://img.shields.io/badge/Demo-0e639c?style=flat-square" alt="Demo" /></a>
+      <a href="https://github.com/joaoelian204/AutoVal-o-AutonomoMineria"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github" alt="Código" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://portal-ciudadano-manta-web.vercel.app/"><img src="https://portafolioweb-joao.netlify.app/content/images/portal-ciudadano-manta-proyecto/1769203679729-how2e6.jpg" alt="Portal Ciudadano Manta" /></a>
+      <h4>🏙️ Portal Ciudadano Manta</h4>
+      <p>Conecta a los habitantes con el GAD Municipal: noticias oficiales, encuestas geolocalizadas y reporte de incidentes en un mapa.</p>
+      <p><code>Vue.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Leaflet</code></p>
+      <a href="https://portal-ciudadano-manta-web.vercel.app/"><img src="https://img.shields.io/badge/Demo-0e639c?style=flat-square" alt="Demo" /></a>
+      <a href="https://github.com/joaoelian204/Portal-Ciudadano-Manta-web"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github" alt="Código" /></a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  ¡Gracias por visitar mi perfil! Siéntete libre de revisar mis repositorios y proyectos. 
+  <a href="https://portafolioweb-joao.netlify.app/projects">Ver todos los proyectos en mi portafolio →</a>
 </p>
+
+---
+
+### 💼 Experiencia
+
+| | Rol | Dónde |
+|---|---|---|
+| 🎓 | **Desarrollador Full Stack** · Proyecto de titulación | Observatorio Territorial — ULEAM · *Actual* |
+| 🏨 | **Practicante de Soporte Técnico** · Pasantías | Hotel Wyndham Sail Plaza Manta |
+| 🌐 | **Desarrollador Full Stack Freelance** · Prestación de servicios | Trillion Quest · Remoto |
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=JoaoElian204&label=Visitas%20al%20perfil&color=0e639c&style=flat-square" alt="Visitas al perfil" />
+</p>
+
+<p align="center">
+  <i>¡Gracias por pasar! Si te interesa mi perfil, escríbeme 🤝</i>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4ec9b0,100:0e639c&height=110&section=footer" width="100%" alt="" />
