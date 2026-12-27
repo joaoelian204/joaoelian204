@@ -103,11 +103,10 @@ const joao = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://panel.130-131-97-144.sslip.io"><img src="https://portafolioweb-joao.netlify.app/content/images/observatorio-kpis-uleam/kpi-01-dashboard-eje.jpg" alt="Observatorio de KPIs" /></a>
+      <img src="https://portafolioweb-joao.netlify.app/content/images/observatorio-kpis-uleam/kpi-01-dashboard-eje.jpg" alt="Observatorio de KPIs" />
       <h4>📊 Observatorio de KPIs — ULEAM</h4>
       <p>Plataforma institucional para registrar, verificar y publicar los indicadores de gestión de la universidad, con semáforo de desempeño, carga masiva desde Excel y fichas PDF.</p>
       <p><code>Laravel</code> <code>Angular</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code></p>
-      <a href="https://panel.130-131-97-144.sslip.io"><img src="https://img.shields.io/badge/Demo_en_vivo-0e639c?style=flat-square" alt="Demo" /></a>
       <img src="https://img.shields.io/badge/En_desarrollo-d7ba7d?style=flat-square" alt="En desarrollo" />
     </td>
     <td width="50%" valign="top">
