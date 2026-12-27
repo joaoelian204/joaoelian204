@@ -120,15 +120,25 @@ const joao = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://valora-auto.vercel.app/"><img src="https://portafolioweb-joao.netlify.app/content/images/autovaluo/1770788033223-sm4oxu.jpg" alt="AutoValúo" /></a>
-      <h4>🚗 AutoValúo</h4>
-      <p>Estima el precio de vehículos usados con Machine Learning a partir de sus datos, con un porcentaje de confianza.</p>
-      <p><code>Python</code> <code>Flask</code> <code>Scikit-learn</code> <code>Vue 3</code> <code>Docker</code></p>
-      <a href="https://valora-auto.vercel.app/"><img src="https://img.shields.io/badge/Demo-0e639c?style=flat-square" alt="Demo" /></a>
-      <a href="https://github.com/joaoelian204/AutoValuo"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github" alt="Código" /></a>
+      <a href="https://github.com/joaoelian204/fabelira"><img src="https://raw.githubusercontent.com/joaoelian204/fabelira/main/docs/capturas/demo.gif" alt="Demostración de Fabelira creando audios a partir de un guion" /></a>
+      <h4>🎙️ Fabelira — App de escritorio</h4>
+      <p>Convierte un guion en audios con voces en español, una para cada personaje y con la emoción de cada escena. Para Windows y Linux; las voces se crean en Google Colab.</p>
+      <p><code>Rust</code> <code>Slint</code> <code>Python</code> <code>Google Colab</code> <code>Qwen3-TTS</code></p>
+      <a href="https://github.com/joaoelian204/fabelira/releases/latest"><img src="https://img.shields.io/badge/Descargar-0e639c?style=flat-square" alt="Descargar" /></a>
+      <a href="https://github.com/joaoelian204/fabelira"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github" alt="Código" /></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://portal-ciudadano-manta-web.vercel.app/"><img src="https://portafolioweb-joao.netlify.app/content/images/portal-ciudadano-manta-proyecto/1769203679729-how2e6.jpg" alt="Portal Ciudadano Manta" /></a>
+      <a href="https://fabelira.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaoelian204/joaoelian204/main/imagenes/fabelira-web-oscuro.png" /><img src="https://raw.githubusercontent.com/joaoelian204/joaoelian204/main/imagenes/fabelira-web-claro.png" alt="Página web de Fabelira" /></picture></a>
+      <h4>🌐 Fabelira — Página web</h4>
+      <p>Página de presentación de la app, con voces para escuchar, modo claro y oscuro y descarga según el sistema del visitante. Sin cookies ni servicios de terceros.</p>
+      <p><code>Astro</code> <code>TypeScript</code> <code>CSS</code> <code>Cloudflare Pages</code></p>
+      <a href="https://fabelira.pages.dev"><img src="https://img.shields.io/badge/Ver_la_página-0e639c?style=flat-square" alt="Ver la página" /></a>
+      <a href="https://github.com/joaoelian204/fabelira-web"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github" alt="Código" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://portal-ciudadano-manta-web.vercel.app/"><img src="https://portafolioweb-joao.netlify.app/content/images/portal-ciudadano-manta-proyecto/1769203679729-how2e6.jpg" alt="Portal Ciudadano Manta" width="50%" /></a>
       <h4>🏙️ Portal Ciudadano Manta</h4>
       <p>Conecta a los habitantes con el GAD Municipal: noticias oficiales, encuestas geolocalizadas y reporte de incidentes en un mapa.</p>
       <p><code>Vue.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Leaflet</code></p>
