@@ -10,7 +10,7 @@
   <a href="https://portafolioweb-joao.netlify.app/"><img src="https://img.shields.io/badge/Portafolio-0e639c?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Portafolio" /></a>
   <a href="https://www.linkedin.com/in/joaoelianmoreira/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:joaoelian24@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://portafolioweb-joao.netlify.app/content/cv/CV_Joao_Elian_Moreira_Palma.pdf"><img src="https://img.shields.io/badge/CV-2ea043?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Descargar CV" /></a>
+  <a href="https://github.com/joaoelian204/joaoelian204/blob/main/cv/Joao_Moreira_CV_Full_Stack.pdf"><img src="https://img.shields.io/badge/CV-2ea043?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Descargar CV" /></a>
   <img src="https://komarev.com/ghpvc/?username=JoaoElian204&label=Visitas&color=4ec9b0&style=for-the-badge" alt="Visitas al perfil" />
 </p>
 
