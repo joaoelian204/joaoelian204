@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e639c,100:4ec9b0&height=190&section=header&text=Joao%20Moreira&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Desarrollador%20Full%20Stack%20%C2%B7%20Enfoque%20Backend&descSize=18&descAlignY=58" width="100%" alt="Joao Moreira — Desarrollador Full Stack" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e639c,100:4ec9b0&height=190&section=header&text=Joao%20Moreira&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Desarrollador%20Full%20Stack%20%C2%B7%20Backend%20y%20Frontend&descSize=18&descAlignY=58" width="100%" alt="Joao Moreira — Desarrollador Full Stack" />
 
 <p align="center">
   <a href="https://portafolioweb-joao.netlify.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=4EC9B0&center=true&vCenter=true&width=620&lines=APIs+REST+y+microservicios+con+Laravel%2C+NestJS+y+Go;Frontends+con+Angular%2C+React+y+Vue;PostgreSQL%2C+Redis+y+Docker+en+producci%C3%B3n;Construyendo+el+Observatorio+de+KPIs+de+la+ULEAM" alt="Lo que hago" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=4EC9B0&center=true&vCenter=true&width=620&lines=APIs+REST+y+microservicios+con+Laravel%2C+NestJS+y+Go;Frontends+con+Angular%2C+React+y+Vue;Bases+de+datos+en+PostgreSQL%2C+Redis+y+Docker;Haciendo+un+sistema+de+KPIs+para+mi+universidad" alt="Lo que hago" />
   </a>
 </p>
 
@@ -25,11 +25,10 @@
 ```ts
 const joao = {
   rol: "Desarrollador Full Stack",
-  enfoque: "Backend · APIs · Datos",
-  experiencia: "1.5 años construyendo software",
+  trabajo: "Backend y Frontend",
   ubicacion: "Manta, Ecuador 🇪🇨",
-  formacion: "Ing. en Software — ULEAM",
-  ahora: "Observatorio de KPIs (ULEAM)",
+  carrera: "Ingeniería de Software",
+  ahora: "Observatorio de KPIs",
   disponible: true,
 };
 ```
@@ -37,11 +36,12 @@ const joao = {
 </td>
 <td width="44%" valign="top">
 
-**Hola, soy Joao.** Construyo aplicaciones web de punta a punta, con el foco puesto en un backend sólido: APIs limpias, bases de datos bien diseñadas y despliegues reproducibles.
+**Hola, soy Joao.** Vivo en Manta, Ecuador y estoy terminando la carrera de Ingeniería de Software en la Universidad Laica Eloy Alfaro de Manabí (ULEAM).
 
-- 🔭 Ahora desarrollo el **sistema de indicadores de gestión** de la ULEAM.
-- 🧩 Fuerte en **Laravel, NestJS, Python y Go**.
-- 🤖 Integro **IA y agentes** para automatizar procesos.
+Me gusta desarrollar aplicaciones que resuelvan problemas reales y trabajo tanto en frontend como en backend.
+
+- 🔭 Para mi titulación estoy haciendo un **sistema de KPIs** para mi propia universidad.
+- 🎙️ También hice **Fabelira**, un proyecto open source que convierte guiones en audio.
 - 💬 Hablo español (nativo) e inglés (básico).
 
 </td>
@@ -103,14 +103,14 @@ const joao = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://portafolioweb-joao.netlify.app/content/images/observatorio-kpis-uleam/kpi-01-dashboard-eje.jpg" alt="Observatorio de KPIs" />
-      <h4>📊 Observatorio de KPIs — ULEAM</h4>
-      <p>Plataforma institucional para registrar, verificar y publicar los indicadores de gestión de la universidad, con semáforo de desempeño, carga masiva desde Excel y fichas PDF.</p>
+      <img src="https://portafolioweb-joao.netlify.app/content/images/observatorio-kpis-uleam/kpi-01-dashboard-eje.webp" alt="Observatorio de KPIs" />
+      <h4>📊 Observatorio de KPIs</h4>
+      <p>Mi proyecto de titulación: una plataforma para que la Universidad Laica Eloy Alfaro de Manabí (ULEAM) registre, verifique y publique sus indicadores de gestión, con metas, carga masiva desde Excel y reportes en PDF y Excel.</p>
       <p><code>Laravel</code> <code>Angular</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code></p>
       <img src="https://img.shields.io/badge/En_desarrollo-d7ba7d?style=flat-square" alt="En desarrollo" />
     </td>
     <td width="50%" valign="top">
-      <img src="https://portafolioweb-joao.netlify.app/content/images/ritmia-app-movil-bienestar/ritmia-01-inicio-comidas.jpg" alt="Ritmia" />
+      <img src="https://portafolioweb-joao.netlify.app/content/images/ritmia-app-movil-bienestar/ritmia-01-inicio-comidas.webp" alt="Ritmia" />
       <h4>💧 Ritmia — App móvil de bienestar</h4>
       <p>App Android de bienestar hecha en equipo: alimentación, hidratación, actividad con GPS y retos, con datos locales en SQLite sincronizados con una API en Go.</p>
       <p><code>React Native</code> <code>Expo</code> <code>Go</code> <code>CouchDB</code> <code>Firebase</code></p>
@@ -137,9 +137,9 @@ const joao = {
   </tr>
   <tr>
     <td colspan="2" align="center" valign="top">
-      <a href="https://portal-ciudadano-manta-web.vercel.app/"><img src="https://portafolioweb-joao.netlify.app/content/images/portal-ciudadano-manta-proyecto/1769203679729-how2e6.jpg" alt="Portal Ciudadano Manta" width="50%" /></a>
-      <h4>🏙️ Portal Ciudadano Manta</h4>
-      <p>Conecta a los habitantes con el GAD Municipal: noticias oficiales, encuestas geolocalizadas y reporte de incidentes en un mapa.</p>
+      <a href="https://portal-ciudadano-manta-web.vercel.app/"><img src="https://portafolioweb-joao.netlify.app/content/images/portal-ciudadano-manta-proyecto/1769203679729-how2e6.webp" alt="Portal Ciudadano Manta" width="50%" /></a>
+      <h4>🏙️ Portal Ciudadano Manta (prototipo)</h4>
+      <p>Propuesta académica hecha en equipo para acercar a la ciudadanía y al municipio de Manta: noticias, encuestas por ubicación y reporte de problemas en un mapa. No es el portal oficial.</p>
       <p><code>Vue.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Leaflet</code></p>
       <a href="https://portal-ciudadano-manta-web.vercel.app/"><img src="https://img.shields.io/badge/Demo-0e639c?style=flat-square" alt="Demo" /></a>
       <a href="https://github.com/joaoelian204/Portal-Ciudadano-Manta-web"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github" alt="Código" /></a>
