@@ -136,6 +136,24 @@ Me gusta desarrollar aplicaciones que resuelvan problemas reales y trabajo tanto
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <a href="https://pliega.pages.dev"><img src="https://raw.githubusercontent.com/joaoelian204/pliega/main/docs/demo.gif" alt="Una hoja de papel se dobla paso a paso hasta ser una mariposa" /></a>
+      <h4>🕊️ Pliega — Taller de origami</h4>
+      <p>54 figuras que se doblan paso a paso en el navegador, en español e inglés. Un motor propio calcula cada pliegue y las pruebas comprueban que el papel nunca se rasga.</p>
+      <p><code>Astro</code> <code>TypeScript</code> <code>Canvas</code> <code>Cloudflare Pages</code></p>
+      <a href="https://pliega.pages.dev"><img src="https://img.shields.io/badge/Ver_la_página-0e639c?style=flat-square" alt="Ver la página" /></a>
+      <a href="https://github.com/joaoelian204/pliega"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github" alt="Código" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://valora-auto.vercel.app"><img src="https://raw.githubusercontent.com/joaoelian204/AutoValuo/main/docs/demo.gif" alt="Se llenan los datos de un auto y el precio aparece en el parabrisas" /></a>
+      <h4>🚗 AutoValúo — Precio de autos usados</h4>
+      <p>Estima cuánto vale un auto en Argentina, Brasil, Chile, Ecuador y Perú, con su rango y cuánto suele fallar. Aprendió de más de 170.000 precios y se reentrena cada mes.</p>
+      <p><code>Python</code> <code>scikit-learn</code> <code>Flask</code> <code>Vue 3</code> <code>TypeScript</code></p>
+      <a href="https://valora-auto.vercel.app"><img src="https://img.shields.io/badge/Probar-0e639c?style=flat-square" alt="Probar" /></a>
+      <a href="https://github.com/joaoelian204/AutoValuo"><img src="https://img.shields.io/badge/Código-181717?style=flat-square&logo=github" alt="Código" /></a>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" align="center" valign="top">
       <a href="https://portal-ciudadano-manta-web.vercel.app/"><img src="https://portafolioweb-joao.netlify.app/content/images/portal-ciudadano-manta-proyecto/1769203679729-how2e6.webp" alt="Portal Ciudadano Manta" width="50%" /></a>
       <h4>🏙️ Portal Ciudadano Manta (prototipo)</h4>
